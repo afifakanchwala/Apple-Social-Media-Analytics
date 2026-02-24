@@ -71,6 +71,14 @@ Performed using **Power Query**:
 - Engagement vs Ad Spend
 - Weekly follower growth (Scatter chart)
 
+  ### 📊 Highest Engagement Rate by Platform
+
+![Highest Engagement Rate](screenshots/highest_engagement_rate.png)
+
+### 📈 Engagement vs Ad Spend
+
+![Engagement vs Ad Spend](screenshots/engagement_vs_Ad_spend.png)
+
 ---
 
 ## 🔹 Task 4 – Hashtag & Content Strategy
@@ -81,6 +89,14 @@ Performed using **Power Query**:
 - Video & Carousel content drove highest engagement
 - Best performing platform-content combination:
   - Twitter + Carousel (14.09% avg engagement rate, count ≥ 10)
+
+    ### 🏷 Most Frequently Used Hashtags
+
+![Apple Hashtags](screenshots/apple_hashtags.png)
+
+### 📊 Platform Content Performance
+
+![Platform Content Analysis](screenshots/platform_content_analysis.png)
 
 ---
 
@@ -99,7 +115,10 @@ Performed using **Power Query**:
   - Highest ROI
   - Highest follower growth
   - Strongest campaign uplift
+    
+### 💰 ROI Analysis by Campaign
 
+![ROI Analysis](screenshots/roi_analysis.png)
 ---
 
 ## 🔹 Task 6 – Follower Retention & Loyalty
